@@ -1,0 +1,261 @@
+/* ==========================================================================
+   Dr. Ayesha Khan — Custom Styles
+   ========================================================================== */
+
+html { scroll-behavior: smooth; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+::selection { background: #0F5C5C; color: #fff; }
+
+/* ---------- Ring mark logo ---------- */
+.ring-mark {
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  border: 2px solid #0F5C5C;
+  position: relative;
+  flex-shrink: 0;
+}
+.ring-mark::before {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  border: 1px solid #C98F6E;
+}
+.ring-mark-light { border-color: #7FBEBC; }
+.ring-mark-light::before { border-color: #C98F6E; }
+
+/* ---------- Typography ---------- */
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #2C8E8B;
+}
+.eyebrow::before {
+  content: '';
+  width: 24px; height: 1px;
+  background: currentColor;
+  display: inline-block;
+}
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+  color: #0F5C5C;
+  margin-top: 0.6rem;
+  line-height: 1.15;
+}
+
+/* ---------- Nav ---------- */
+.nav-link { position: relative; transition: color 0.25s ease; }
+.nav-link::after {
+  content: ''; position: absolute; left: 0; bottom: -6px;
+  width: 0%; height: 2px; background: #C98F6E;
+  transition: width 0.3s ease;
+}
+.nav-link:hover { color: #0F5C5C; }
+.nav-link:hover::after { width: 100%; }
+.mobile-link { border-bottom: 1px solid rgba(15,92,92,0.08); padding-bottom: 0.85rem; }
+
+/* ---------- Buttons ---------- */
+.btn-teal {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: #0F5C5C; color: #fff;
+  font-weight: 600; font-size: 0.9rem;
+  padding: 0.9rem 1.9rem; border-radius: 999px;
+  transition: all 0.3s cubic-bezier(.2,.8,.2,1);
+  box-shadow: 0 10px 26px -10px rgba(15,92,92,0.5);
+}
+.btn-teal:hover { background: #C98F6E; transform: translateY(-2px); }
+
+.btn-outline-teal {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  border: 1px solid rgba(15,92,92,0.3); color: #0F5C5C;
+  font-weight: 600; font-size: 0.9rem;
+  padding: 0.9rem 1.9rem; border-radius: 999px;
+  transition: all 0.3s ease;
+}
+.btn-outline-teal:hover { background: #0F5C5C; color: #fff; border-color: #0F5C5C; }
+
+.btn-clay {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: #C98F6E; color: #fff;
+  font-weight: 600; font-size: 0.9rem;
+  padding: 0.9rem 1.9rem; border-radius: 999px;
+  transition: all 0.3s ease;
+}
+.btn-clay:hover { background: #fff; color: #0F5C5C; transform: translateY(-2px); }
+
+/* ---------- Icon badges ---------- */
+.icon-badge {
+  flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%;
+  background: #EFF7F7; color: #0F5C5C;
+  display: flex; align-items: center; justify-content: center;
+}
+.icon-badge-light {
+  flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%;
+  background: rgba(255,255,255,0.08); color: #7FBEBC;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* ---------- Stat card ---------- */
+.stat-card {
+  background: #F7F5F0;
+  border-radius: 16px;
+  padding: 1.5rem 1.25rem;
+  text-align: center;
+}
+
+/* ---------- Expertise cards ---------- */
+.expertise-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 2rem 1.75rem;
+  box-shadow: 0 10px 30px -20px rgba(15,92,92,0.25);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+.expertise-card:hover { transform: translateY(-6px); box-shadow: 0 22px 36px -18px rgba(15,92,92,0.3); }
+.expertise-icon {
+  width: 52px; height: 52px; border-radius: 14px;
+  background: #EFF7F7; color: #0F5C5C;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* ---------- Treatments ---------- */
+.filter-btn {
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border: 1px solid rgba(15,92,92,0.2);
+  color: #0F5C5C;
+  transition: all 0.25s ease;
+}
+.filter-btn:hover { border-color: #0F5C5C; }
+.filter-btn.active { background: #0F5C5C; color: #fff; border-color: #0F5C5C; }
+
+.treatment-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px -20px rgba(15,92,92,0.28);
+  transition: transform 0.4s cubic-bezier(.2,.8,.2,1), opacity 0.35s ease;
+}
+.treatment-card:hover { transform: translateY(-6px); }
+.treatment-card.hidden-filter { display: none; }
+.treatment-img { width: 100%; height: 190px; object-fit: cover; transition: transform 0.6s ease; }
+.treatment-card:hover .treatment-img { transform: scale(1.06); }
+.tag {
+  display: inline-block;
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
+  color: #0F5C5C; background: #EFF7F7;
+  padding: 0.25rem 0.7rem; border-radius: 999px;
+}
+
+/* ---------- Before/After ---------- */
+.ba-card {
+  background: #fff; border-radius: 18px; overflow: hidden;
+  box-shadow: 0 12px 30px -20px rgba(15,92,92,0.28);
+  transition: transform 0.35s ease;
+}
+.ba-card:hover { transform: translateY(-6px); }
+
+/* ---------- Testimonial slider ---------- */
+.testimonial-slide {
+  position: absolute; inset: 0; opacity: 0; transform: translateX(24px);
+  transition: opacity 0.5s ease, transform 0.5s ease; pointer-events: none;
+}
+.testimonial-slide.active { opacity: 1; transform: translateX(0); pointer-events: auto; position: relative; }
+.slider-arrow {
+  width: 42px; height: 42px; border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.25); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.3s ease;
+}
+.slider-arrow:hover { background: #C98F6E; border-color: #C98F6E; }
+.testimonial-dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.25); transition: all 0.3s ease; cursor: pointer; }
+.testimonial-dot.active { background: #C98F6E; width: 22px; border-radius: 4px; }
+
+/* ---------- Credentials ---------- */
+.cred-card {
+  border-left: 2px solid #C98F6E;
+  padding-left: 1.25rem;
+}
+
+/* ---------- FAQ ---------- */
+.faq-item { background: #F7F5F0; border-radius: 14px; overflow: hidden; }
+.faq-question {
+  width: 100%; display: flex; align-items: center; justify-content: space-between;
+  padding: 1.25rem 1.5rem; text-align: left; font-weight: 600; color: #0F5C5C; font-size: 0.98rem;
+}
+.faq-icon { width: 18px; height: 18px; flex-shrink: 0; transition: transform 0.35s ease; color: #C98F6E; }
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+.faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; color: #1D2A2C; opacity: 0.7; font-size: 0.92rem; line-height: 1.6; }
+.faq-item.open .faq-answer { max-height: 220px; padding: 0 1.5rem 1.5rem; }
+
+/* ---------- Forms (dark section) ---------- */
+.form-label { display: block; font-size: 0.76rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #7FBEBC; margin-bottom: 0.5rem; }
+.form-input {
+  width: 100%; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 10px; padding: 0.8rem 1rem; color: #fff; font-size: 0.92rem;
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+.form-input::placeholder { color: rgba(255,255,255,0.35); }
+.form-input:focus { outline: none; border-color: #C98F6E; background: rgba(255,255,255,0.1); }
+.form-input.error { border-color: #E27272; }
+.form-error { display: none; color: #F2A5A5; font-size: 0.75rem; margin-top: 0.4rem; }
+.form-input.error + .form-error { display: block; }
+select.form-input option { color: #0F5C5C; }
+
+/* ---------- Forms (light modal) ---------- */
+.form-label-light { display: block; font-size: 0.76rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #2C8E8B; margin-bottom: 0.5rem; }
+.form-input-light {
+  width: 100%; background: #F7F5F0; border: 1px solid rgba(15,92,92,0.12);
+  border-radius: 10px; padding: 0.8rem 1rem; color: #1D2A2C; font-size: 0.92rem;
+  transition: border-color 0.25s ease;
+}
+.form-input-light:focus { outline: none; border-color: #0F5C5C; }
+.form-input-light.error { border-color: #D9534F; }
+.form-error-light { display: none; color: #D9534F; font-size: 0.75rem; margin-top: 0.4rem; }
+.form-input-light.error + .form-error-light { display: block; }
+
+/* ---------- Footer ---------- */
+.footer-heading { color: #fff; font-weight: 600; font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 1.25rem; }
+.footer-link { transition: color 0.25s ease; }
+.footer-link:hover { color: #C98F6E; }
+.social-icon {
+  width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.15);
+  display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;
+}
+.social-icon:hover { background: #C98F6E; border-color: #C98F6E; color: #062020; }
+
+/* ---------- Modal ---------- */
+#bookingModal.flex .modal-panel { animation: modalIn 0.35s cubic-bezier(.2,.8,.2,1); }
+@keyframes modalIn { from { opacity: 0; transform: translateY(20px) scale(0.98);} to { opacity: 1; transform: translateY(0) scale(1);} }
+
+/* ---------- Scroll reveal ---------- */
+.reveal-up { opacity: 0; transform: translateY(24px); animation: revealUp 0.9s cubic-bezier(.2,.8,.2,1) forwards; }
+.reveal-up.delay-1 { animation-delay: 0.15s; }
+.reveal-up.delay-2 { animation-delay: 0.3s; }
+.reveal-up.delay-3 { animation-delay: 0.45s; }
+@keyframes revealUp { to { opacity: 1; transform: translateY(0); } }
+
+.reveal-on-scroll { opacity: 0; transform: translateY(32px); transition: opacity 0.8s cubic-bezier(.2,.8,.2,1), transform 0.8s cubic-bezier(.2,.8,.2,1); }
+.reveal-on-scroll.in-view { opacity: 1; transform: translateY(0); }
+.reveal-on-scroll.delay-1.in-view { transition-delay: 0.1s; }
+.reveal-on-scroll.delay-2.in-view { transition-delay: 0.2s; }
+.reveal-on-scroll.delay-3.in-view { transition-delay: 0.3s; }
+
+/* ---------- Mobile menu hamburger ---------- */
+#menuBtn.open .hamburger-line:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+#menuBtn.open .hamburger-line:nth-child(2) { opacity: 0; }
+#menuBtn.open .hamburger-line:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }

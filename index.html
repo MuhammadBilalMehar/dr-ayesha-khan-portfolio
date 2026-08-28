@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Ayesha Khan — Consultant Dermatologist</title>
+<meta name="description" content="Dr. Ayesha Khan is a board-certified Consultant Dermatologist specializing in medical, surgical, and cosmetic dermatology.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          teal: { DEFAULT:'#0F5C5C', 50:'#EFF7F7', 100:'#D6EBEA', 200:'#ADD6D5', 300:'#7FBEBC', 400:'#4FA6A3', 500:'#2C8E8B', 600:'#0F5C5C', 700:'#0C4A4A', 800:'#0A3A3A', 900:'#072828' },
+          sand: '#F7F5F0',
+          ink: '#1D2A2C',
+          clay: '#C98F6E'
+        },
+        fontFamily: {
+          display: ['"Cormorant Garamond"', 'serif'],
+          body: ['Inter', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-body text-ink bg-white antialiased">
+
+<!-- ============ NAVBAR ============ -->
+<header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 bg-white/90 backdrop-blur-md">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="flex items-center justify-between h-20">
+      <a href="#home" class="flex items-center gap-3">
+        <span class="ring-mark"></span>
+        <span class="leading-tight">
+          <span class="block font-display text-xl font-semibold text-teal-800">Dr. Ayesha Khan</span>
+          <span class="block text-[10px] tracking-[0.3em] text-teal-500 uppercase">Consultant Dermatologist</span>
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-9 text-sm font-medium text-teal-900/80">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#expertise" class="nav-link">Expertise</a>
+        <a href="#treatments" class="nav-link">Treatments</a>
+        <a href="#gallery" class="nav-link">Results</a>
+        <a href="#testimonials" class="nav-link">Patients Say</a>
+        <a href="#clinic" class="nav-link">Clinic</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-4">
+        <button id="openBookingBtn" class="btn-teal text-sm">Book an Appointment</button>
+      </div>
+
+      <button id="menuBtn" aria-label="Toggle menu" class="lg:hidden flex flex-col justify-center items-center w-10 h-10 gap-[5px]">
+        <span class="hamburger-line w-6 h-[2px] bg-teal-800 transition-all duration-300"></span>
+        <span class="hamburger-line w-6 h-[2px] bg-teal-800 transition-all duration-300"></span>
+        <span class="hamburger-line w-6 h-[2px] bg-teal-800 transition-all duration-300"></span>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="lg:hidden max-h-0 overflow-hidden transition-all duration-500 bg-white border-t border-teal-100">
+    <nav class="flex flex-col px-6 py-6 gap-5 text-teal-900 font-medium">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#expertise" class="mobile-link">Expertise</a>
+      <a href="#treatments" class="mobile-link">Treatments</a>
+      <a href="#gallery" class="mobile-link">Results</a>
+      <a href="#testimonials" class="mobile-link">Patients Say</a>
+      <a href="#clinic" class="mobile-link">Clinic</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <button id="openBookingBtnMobile" class="btn-teal text-center mt-2 justify-center">Book an Appointment</button>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="home" class="relative pt-40 pb-24 lg:pt-48 lg:pb-32 bg-sand overflow-hidden">
+  <div class="absolute -top-24 -right-24 w-[480px] h-[480px] rounded-full border border-teal-200/60 hidden lg:block"></div>
+  <div class="absolute -top-10 -right-10 w-[380px] h-[380px] rounded-full border border-teal-300/50 hidden lg:block"></div>
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-16 items-center relative">
+    <div>
+      <p class="reveal-up eyebrow">Board-Certified Dermatologist</p>
+      <h1 class="reveal-up delay-1 font-display font-medium text-5xl sm:text-6xl lg:text-[4.2rem] text-teal-900 leading-[1.08] mt-4">
+        Skin care rooted in <span class="italic text-clay">precision</span> &amp; care.
+      </h1>
+      <p class="reveal-up delay-2 text-teal-900/70 text-lg max-w-lg mt-6 leading-relaxed">
+        Dr. Ayesha Khan brings 15 years of clinical expertise in medical, surgical, and cosmetic dermatology — combining evidence-based treatment with a calm, patient-first approach.
+      </p>
+      <div class="reveal-up delay-3 flex flex-wrap gap-4 mt-10">
+        <button id="openBookingBtnHero" class="btn-teal">Book an Appointment</button>
+        <a href="#treatments" class="btn-outline-teal">View Treatments</a>
+      </div>
+
+      <div class="reveal-up delay-3 flex items-center gap-8 mt-14">
+        <div>
+          <p class="font-display text-3xl text-teal-800 font-semibold"><span class="counter" data-target="15">0</span>+</p>
+          <p class="text-xs text-teal-900/50 uppercase tracking-wide mt-1">Years Experience</p>
+        </div>
+        <div class="w-px h-10 bg-teal-900/10"></div>
+        <div>
+          <p class="font-display text-3xl text-teal-800 font-semibold"><span class="counter" data-target="10">0</span>K+</p>
+          <p class="text-xs text-teal-900/50 uppercase tracking-wide mt-1">Patients Treated</p>
+        </div>
+        <div class="w-px h-10 bg-teal-900/10"></div>
+        <div>
+          <p class="font-display text-3xl text-teal-800 font-semibold"><span class="counter" data-target="30">0</span>+</p>
+          <p class="text-xs text-teal-900/50 uppercase tracking-wide mt-1">Treatments</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal-on-scroll relative">
+      <div class="relative rounded-full overflow-hidden aspect-square max-w-md mx-auto shadow-2xl ring-8 ring-white">
+        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=900&q=80" alt="Portrait of Dr. Ayesha Khan" class="w-full h-full object-cover">
+      </div>
+      <div class="absolute top-4 -left-4 sm:left-0 bg-white rounded-xl shadow-xl px-5 py-4 flex items-center gap-3">
+        <span class="w-10 h-10 rounded-full bg-teal-50 text-teal-600 flex items-center justify-center">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M9 12.75l3 3m0 0l3-3m-3 3v-7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </span>
+        <div>
+          <p class="text-xs text-teal-900/50">Certified by</p>
+          <p class="text-sm font-semibold text-teal-900">American Board of Dermatology</p>
+        </div>
+      </div>
+      <div class="absolute bottom-4 -right-2 sm:right-0 bg-teal-800 text-white rounded-xl shadow-xl px-5 py-4">
+        <p class="text-xs text-teal-200">Currently accepting</p>
+        <p class="text-sm font-semibold">New Patients</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTRODUCTION ============ -->
+<section id="about" class="py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-5 gap-16 items-start">
+    <div class="lg:col-span-2 reveal-on-scroll">
+      <p class="eyebrow">Professional Introduction</p>
+      <h2 class="section-title">A dedicated approach <span class="italic text-clay">to healthy skin.</span></h2>
+    </div>
+    <div class="lg:col-span-3 reveal-on-scroll delay-1">
+      <p class="text-teal-900/70 leading-relaxed text-lg">
+        Dr. Ayesha Khan is a fellowship-trained Consultant Dermatologist with a practice built on scientific rigor and genuine patient care. She earned her MD in Dermatology and completed advanced fellowship training in Mohs micrographic surgery and cosmetic dermatology.
+      </p>
+      <p class="text-teal-900/70 leading-relaxed text-lg mt-5">
+        Her philosophy is simple: listen carefully, diagnose precisely, and treat conservatively — always prioritizing the least invasive path to healthy, confident skin. Patients travel from across the region for her expertise in complex medical dermatology and refined cosmetic outcomes.
+      </p>
+
+      <div class="grid sm:grid-cols-3 gap-6 mt-10">
+        <div class="stat-card">
+          <p class="font-display text-4xl text-teal-700 font-semibold"><span class="counter" data-target="15">0</span>+</p>
+          <p class="text-sm text-teal-900/60 mt-1">Years Experience</p>
+        </div>
+        <div class="stat-card">
+          <p class="font-display text-4xl text-teal-700 font-semibold"><span class="counter" data-target="10">0</span>K+</p>
+          <p class="text-sm text-teal-900/60 mt-1">Patients Treated</p>
+        </div>
+        <div class="stat-card">
+          <p class="font-display text-4xl text-teal-700 font-semibold"><span class="counter" data-target="30">0</span>+</p>
+          <p class="text-sm text-teal-900/60 mt-1">Treatments Offered</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AREAS OF EXPERTISE ============ -->
+<section id="expertise" class="py-28 bg-sand">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center max-w-2xl mx-auto reveal-on-scroll">
+      <p class="eyebrow justify-center">Areas of Expertise</p>
+      <h2 class="section-title">Comprehensive care, <span class="italic text-clay">every visit.</span></h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-16">
+      <div class="expertise-card reveal-on-scroll">
+        <div class="expertise-icon">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4.5c-4.5 0-8.25 3-9.75 7.5 1.5 4.5 5.25 7.5 9.75 7.5s8.25-3 9.75-7.5C20.25 7.5 16.5 4.5 12 4.5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 15a3 3 0 100-6 3 3 0 000 6z"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-semibold text-teal-900 mt-5">Medical Dermatology</h3>
+        <p class="text-sm text-teal-900/60 mt-2 leading-relaxed">Acne, eczema, psoriasis, and complex skin conditions.</p>
+      </div>
+      <div class="expertise-card reveal-on-scroll delay-1">
+        <div class="expertise-icon">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-semibold text-teal-900 mt-5">Surgical Dermatology</h3>
+        <p class="text-sm text-teal-900/60 mt-2 leading-relaxed">Mohs surgery, skin cancer removal, and biopsy procedures.</p>
+      </div>
+      <div class="expertise-card reveal-on-scroll delay-2">
+        <div class="expertise-icon">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-semibold text-teal-900 mt-5">Cosmetic Dermatology</h3>
+        <p class="text-sm text-teal-900/60 mt-2 leading-relaxed">Botox, fillers, laser resurfacing, and anti-aging treatments.</p>
+      </div>
+      <div class="expertise-card reveal-on-scroll delay-3">
+        <div class="expertise-icon">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 21a9 9 0 100-18 9 9 0 000 18zM12 7.5v4.5l3 1.5"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-semibold text-teal-900 mt-5">Pediatric Dermatology</h3>
+        <p class="text-sm text-teal-900/60 mt-2 leading-relaxed">Gentle diagnosis and care for children's skin concerns.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TREATMENTS ============ -->
+<section id="treatments" class="py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="flex flex-wrap justify-between items-end gap-6 reveal-on-scroll">
+      <div>
+        <p class="eyebrow">Treatments &amp; Services</p>
+        <h2 class="section-title">Tailored treatments <span class="italic text-clay">for every concern.</span></h2>
+      </div>
+      <div class="flex flex-wrap gap-3" id="treatmentFilters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="medical">Medical</button>
+        <button class="filter-btn" data-filter="cosmetic">Cosmetic</button>
+        <button class="filter-btn" data-filter="laser">Laser</button>
+      </div>
+    </div>
+
+    <div id="treatmentGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-14">
+      <div class="treatment-card reveal-on-scroll" data-category="medical">
+        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=80" alt="Acne treatment consultation" class="treatment-img">
+        <div class="p-6">
+          <span class="tag">Medical</span>
+          <h3 class="font-display text-xl font-semibold text-teal-900 mt-3">Acne &amp; Scar Therapy</h3>
+          <p class="text-sm text-teal-900/60 mt-2 leading-relaxed">Personalized regimens combining topical and procedural care.</p>
+        </div>
+      </div>
+      <div class="treatment-card reveal-on-scroll delay-1" data-category="cosmetic">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=80" alt="Botox and filler treatment" class="treatment-img">
+        <div class="p-6">
+          <span class="tag">Cosmetic</span>
+          <h3 class="font-display text-xl font-semibold text-teal-900 mt-3">Botox &amp; Dermal Fillers</h3>
+          <p class="text-sm text-teal-900/60 mt-2 leading-relaxed">Natural-looking rejuvenation with precise injection technique.</p>
+        </div>
+      </div>
+      <div class="treatment-card reveal-on-scroll delay-2" data-category="laser">
+        <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=700&q=80" alt="Laser skin resurfacing" class="treatment-img">
+        <div class="p-6">
+          <span class="tag">Laser</span>
+          <h3 class="font-display text-xl font-semibold text-teal-900 mt-3">Laser Skin Resurfacing</h3>
+          <p class="text-sm text-teal-900/60 mt-2 leading-relaxed">Advanced laser technology for tone, texture, and scarring.</p>
+        </div>
+      </div>
+      <div class="treatment-card reveal-on-scroll" data-category="medical">
+        <img src="https://images.unsplash.com/photo-1631815589968-fdb09a223b1e?auto=format&fit=crop&w=700&q=80" alt="Eczema and psoriasis treatment" class="treatment-img">
+        <div class="p-6">
+          <span class="tag">Medical</span>
+          <h3 class="font-display text-xl font-semibold text-teal-900 mt-3">Eczema &amp; Psoriasis Care</h3>
+          <p class="text-sm text-teal-900/60 mt-2 leading-relaxed">Long-term management plans for chronic skin conditions.</p>
+        </div>
+      </div>
+      <div class="treatment-card reveal-on-scroll delay-1" data-category="cosmetic">
+        <img src="https://images.unsplash.com/photo-1620756236334-6798e1af6b4c?auto=format&fit=crop&w=700&q=80" alt="Chemical peel treatment" class="treatment-img">
+        <div class="p-6">
+          <span class="tag">Cosmetic</span>
+          <h3 class="font-display text-xl font-semibold text-teal-900 mt-3">Signature Chemical Peels</h3>
+          <p class="text-sm text-teal-900/60 mt-2 leading-relaxed">Customized peels to brighten, refine, and renew skin.</p>
+        </div>
+      </div>
+      <div class="treatment-card reveal-on-scroll delay-2" data-category="laser">
+        <img src="https://images.unsplash.com/photo-1598257006463-7c98e0c81f89?auto=format&fit=crop&w=700&q=80" alt="Laser hair removal treatment" class="treatment-img">
+        <div class="p-6">
+          <span class="tag">Laser</span>
+          <h3 class="font-display text-xl font-semibold text-teal-900 mt-3">Laser Hair Removal</h3>
+          <p class="text-sm text-teal-900/60 mt-2 leading-relaxed">Fast, effective, and comfortable long-term hair reduction.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEFORE & AFTER GALLERY ============ -->
+<section id="gallery" class="py-28 bg-sand">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center max-w-2xl mx-auto reveal-on-scroll">
+      <p class="eyebrow justify-center">Real Results</p>
+      <h2 class="section-title">Before &amp; <span class="italic text-clay">after.</span></h2>
+      <p class="text-teal-900/60 mt-4 text-sm">Results vary by patient. Shown with consent for illustrative purposes.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-14">
+      <div class="ba-card reveal-on-scroll">
+        <div class="grid grid-cols-2">
+          <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=400&q=70" class="w-full h-52 object-cover" alt="Before acne treatment">
+          <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=400&q=70" class="w-full h-52 object-cover" alt="After acne treatment">
+        </div>
+        <p class="p-4 text-sm font-semibold text-teal-900">Acne Scar Revision — 12 Weeks</p>
+      </div>
+      <div class="ba-card reveal-on-scroll delay-1">
+        <div class="grid grid-cols-2">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=70" class="w-full h-52 object-cover" alt="Before rejuvenation">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=400&q=70" class="w-full h-52 object-cover" alt="After rejuvenation">
+        </div>
+        <p class="p-4 text-sm font-semibold text-teal-900">Skin Rejuvenation — 6 Weeks</p>
+      </div>
+      <div class="ba-card reveal-on-scroll delay-2">
+        <div class="grid grid-cols-2">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=400&q=70" class="w-full h-52 object-cover" alt="Before pigmentation treatment">
+          <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=400&q=70" class="w-full h-52 object-cover" alt="After pigmentation treatment">
+        </div>
+        <p class="p-4 text-sm font-semibold text-teal-900">Pigmentation Correction — 8 Weeks</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section id="testimonials" class="py-28 bg-teal-900 text-white overflow-hidden relative">
+  <div class="absolute inset-0 opacity-[0.05] bg-[radial-gradient(circle_at_1px_1px,white_1px,transparent_0)] [background-size:26px_26px]"></div>
+  <div class="max-w-4xl mx-auto px-6 lg:px-10 text-center reveal-on-scroll relative">
+    <p class="eyebrow justify-center text-teal-300">Patient Testimonials</p>
+    <h2 class="section-title text-white">Trusted by <span class="italic text-clay">thousands.</span></h2>
+  </div>
+
+  <div class="max-w-3xl mx-auto mt-14 px-6 relative">
+    <div id="testimonialTrack" class="relative min-h-[240px]">
+      <div class="testimonial-slide active">
+        <p class="font-display text-2xl leading-snug text-center">"Dr. Khan diagnosed a condition two other dermatologists had missed. Her attention to detail changed my life."</p>
+        <p class="mt-6 font-semibold text-center">Sarah Malik</p>
+        <p class="text-sm text-teal-300 text-center">Patient since 2021</p>
+      </div>
+      <div class="testimonial-slide">
+        <p class="font-display text-2xl leading-snug text-center">"The most thorough, honest consultation I've ever had. She never oversells — just gives you the facts."</p>
+        <p class="mt-6 font-semibold text-center">Farhan Ahmed</p>
+        <p class="text-sm text-teal-300 text-center">Cosmetic Patient</p>
+      </div>
+      <div class="testimonial-slide">
+        <p class="font-display text-2xl leading-snug text-center">"My daughter's eczema is finally under control. Dr. Khan's patience with kids is remarkable."</p>
+        <p class="mt-6 font-semibold text-center">Nadia Hussain</p>
+        <p class="text-sm text-teal-300 text-center">Parent Patient</p>
+      </div>
+    </div>
+    <div class="flex items-center justify-center gap-6 mt-10">
+      <button id="testimonialPrev" class="slider-arrow" aria-label="Previous testimonial">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+      </button>
+      <div id="testimonialDots" class="flex gap-2"></div>
+      <button id="testimonialNext" class="slider-arrow" aria-label="Next testimonial">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section class="py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center max-w-2xl mx-auto reveal-on-scroll">
+      <p class="eyebrow justify-center">Certifications &amp; Education</p>
+      <h2 class="section-title">Credentials built on <span class="italic text-clay">rigorous training.</span></h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-16">
+      <div class="cred-card reveal-on-scroll">
+        <p class="text-xs text-teal-500 font-semibold uppercase tracking-wide">2009</p>
+        <h3 class="font-display text-lg font-semibold text-teal-900 mt-2">MD, Dermatology</h3>
+        <p class="text-sm text-teal-900/60 mt-1">Aga Khan University Medical College</p>
+      </div>
+      <div class="cred-card reveal-on-scroll delay-1">
+        <p class="text-xs text-teal-500 font-semibold uppercase tracking-wide">2012</p>
+        <h3 class="font-display text-lg font-semibold text-teal-900 mt-2">Fellowship, Mohs Surgery</h3>
+        <p class="text-sm text-teal-900/60 mt-1">Cleveland Clinic Dermatology Institute</p>
+      </div>
+      <div class="cred-card reveal-on-scroll delay-2">
+        <p class="text-xs text-teal-500 font-semibold uppercase tracking-wide">2014</p>
+        <h3 class="font-display text-lg font-semibold text-teal-900 mt-2">Board Certification</h3>
+        <p class="text-sm text-teal-900/60 mt-1">American Board of Dermatology</p>
+      </div>
+      <div class="cred-card reveal-on-scroll delay-3">
+        <p class="text-xs text-teal-500 font-semibold uppercase tracking-wide">2018</p>
+        <h3 class="font-display text-lg font-semibold text-teal-900 mt-2">Diplomate, Cosmetic Derm.</h3>
+        <p class="text-sm text-teal-900/60 mt-1">American Academy of Cosmetic Surgery</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLINIC INFO ============ -->
+<section id="clinic" class="py-28 bg-sand">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-14 items-center">
+    <div class="reveal-on-scroll relative">
+      <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=80" alt="Modern dermatology clinic interior" class="rounded-2xl w-full h-[440px] object-cover shadow-xl">
+    </div>
+    <div class="reveal-on-scroll delay-1">
+      <p class="eyebrow">The Clinic</p>
+      <h2 class="section-title">A calm space, <span class="italic text-clay">built for care.</span></h2>
+      <p class="text-teal-900/70 leading-relaxed mt-6">
+        Located in the heart of the city, our clinic offers a serene, private setting equipped with the latest dermatological technology — from advanced laser systems to in-house dermoscopy and skin imaging.
+      </p>
+      <div class="grid sm:grid-cols-2 gap-6 mt-8">
+        <div class="flex gap-4">
+          <div class="icon-badge">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          </div>
+          <div>
+            <p class="font-semibold text-teal-900">Mon – Sat</p>
+            <p class="text-sm text-teal-900/60 mt-1">9:00 AM – 6:00 PM</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="icon-badge">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <div>
+            <p class="font-semibold text-teal-900">Clifton Medical Tower</p>
+            <p class="text-sm text-teal-900/60 mt-1">Suite 402, Level 4</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="py-28 bg-white">
+  <div class="max-w-4xl mx-auto px-6 lg:px-10">
+    <div class="text-center reveal-on-scroll">
+      <p class="eyebrow justify-center">FAQ</p>
+      <h2 class="section-title">Frequently Asked <span class="italic text-clay">Questions.</span></h2>
+    </div>
+
+    <div id="faqAccordion" class="mt-14 space-y-4">
+      <div class="faq-item reveal-on-scroll">
+        <button class="faq-question">
+          <span>Do I need a referral to book a consultation?</span>
+          <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </button>
+        <div class="faq-answer"><p>No referral is required. You can book a consultation directly through our online form or by phone.</p></div>
+      </div>
+      <div class="faq-item reveal-on-scroll">
+        <button class="faq-question">
+          <span>How long is a typical first appointment?</span>
+          <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </button>
+        <div class="faq-answer"><p>Initial consultations typically last 30-45 minutes, allowing time for a full history, examination, and treatment discussion.</p></div>
+      </div>
+      <div class="faq-item reveal-on-scroll">
+        <button class="faq-question">
+          <span>Are cosmetic treatments covered by insurance?</span>
+          <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </button>
+        <div class="faq-answer"><p>Medical dermatology visits are typically covered; cosmetic procedures are self-pay. Our team can help verify your coverage in advance.</p></div>
+      </div>
+      <div class="faq-item reveal-on-scroll">
+        <button class="faq-question">
+          <span>How soon can I get an appointment?</span>
+          <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </button>
+        <div class="faq-answer"><p>Most new patients are seen within 1-2 weeks. Urgent concerns are prioritized and can often be accommodated sooner.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="py-28 bg-teal-900 text-white relative overflow-hidden">
+  <div class="absolute inset-0 opacity-[0.05] bg-[radial-gradient(circle_at_1px_1px,white_1px,transparent_0)] [background-size:26px_26px]"></div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-16 relative">
+    <div class="reveal-on-scroll">
+      <p class="eyebrow text-teal-300">Contact &amp; Location</p>
+      <h2 class="section-title text-white">Visit us or <span class="italic text-clay">reach out.</span></h2>
+      <p class="text-teal-200 mt-6 leading-relaxed max-w-md">Reach out with any questions about treatments, scheduling, or insurance — our care coordinators respond within one business day.</p>
+
+      <div class="mt-10 space-y-6">
+        <div class="flex items-start gap-4">
+          <div class="icon-badge-light">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <p class="text-teal-100 text-sm leading-relaxed">Clifton Medical Tower, Suite 402,<br>Karachi, 75600</p>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="icon-badge-light">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          </div>
+          <p class="text-teal-100 text-sm leading-relaxed">+92 21 3567 1122</p>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="icon-badge-light">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <p class="text-teal-100 text-sm leading-relaxed">care@drayeshakhan.com</p>
+        </div>
+      </div>
+    </div>
+
+    <form id="appointmentForm" class="reveal-on-scroll delay-1 bg-white/5 border border-white/10 rounded-2xl p-8 backdrop-blur-sm" novalidate>
+      <h3 class="font-display text-2xl font-semibold mb-6">Book an Appointment</h3>
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div>
+          <label class="form-label">Full Name</label>
+          <input type="text" name="name" class="form-input" placeholder="Your name">
+          <p class="form-error">Please enter your full name.</p>
+        </div>
+        <div>
+          <label class="form-label">Phone Number</label>
+          <input type="tel" name="phone" class="form-input" placeholder="+92 300 0000000">
+          <p class="form-error">Please enter a valid phone number.</p>
+        </div>
+      </div>
+      <div class="mt-5">
+        <label class="form-label">Email Address</label>
+        <input type="email" name="email" class="form-input" placeholder="you@example.com">
+        <p class="form-error">Please enter a valid email.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-5 mt-5">
+        <div>
+          <label class="form-label">Preferred Treatment</label>
+          <select name="treatment" class="form-input">
+            <option value="">Select a treatment</option>
+            <option>General Consultation</option>
+            <option>Acne &amp; Scar Therapy</option>
+            <option>Botox &amp; Fillers</option>
+            <option>Laser Treatment</option>
+          </select>
+        </div>
+        <div>
+          <label class="form-label">Preferred Date</label>
+          <input type="date" name="date" class="form-input">
+        </div>
+      </div>
+      <button type="submit" class="btn-clay w-full mt-6 justify-center">Request Appointment</button>
+      <p id="formSuccess" class="hidden text-clay text-sm mt-4 text-center">Thank you — our team will confirm your appointment shortly.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-[#062020] pt-20 pb-10 text-teal-200">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-12">
+    <div>
+      <div class="flex items-center gap-3 mb-5">
+        <span class="ring-mark ring-mark-light"></span>
+        <span class="font-display text-lg text-white font-semibold">Dr. Ayesha Khan</span>
+      </div>
+      <p class="text-sm leading-relaxed max-w-xs">Board-certified Consultant Dermatologist providing evidence-based medical, surgical, and cosmetic skin care.</p>
+      <div class="flex gap-3 mt-6">
+        <a href="#" class="social-icon" aria-label="Instagram"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2c2.7 0 3.1 0 4.1.1 1 .1 1.7.2 2.3.5.6.3 1.1.6 1.6 1.1.5.5.8 1 1.1 1.6.3.6.4 1.3.5 2.3.1 1 .1 1.4.1 4.1s0 3.1-.1 4.1c-.1 1-.2 1.7-.5 2.3a4.6 4.6 0 01-1.1 1.6 4.6 4.6 0 01-1.6 1.1c-.6.3-1.3.4-2.3.5-1 .1-1.4.1-4.1.1s-3.1 0-4.1-.1c-1-.1-1.7-.2-2.3-.5a4.6 4.6 0 01-1.6-1.1 4.6 4.6 0 01-1.1-1.6c-.3-.6-.4-1.3-.5-2.3C2 15.1 2 14.7 2 12s0-3.1.1-4.1c.1-1 .2-1.7.5-2.3.3-.6.6-1.1 1.1-1.6.5-.5 1-.8 1.6-1.1.6-.3 1.3-.4 2.3-.5C8.9 2 9.3 2 12 2zm0 5a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zm5.2-8.4a1.2 1.2 0 100-2.4 1.2 1.2 0 000 2.4z"/></svg></a>
+        <a href="#" class="social-icon" aria-label="Facebook"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12a10 10 0 10-11.5 9.9v-7H8v-2.9h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6v1.9H16l-.4 2.9h-2.1v7A10 10 0 0022 12z"/></svg></a>
+        <a href="#" class="social-icon" aria-label="LinkedIn"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11.02 5 2.5 2.5 0 01-.02-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.8h-4V9z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <p class="footer-heading">Quick Links</p>
+      <ul class="space-y-3 text-sm">
+        <li><a href="#about" class="footer-link">About</a></li>
+        <li><a href="#treatments" class="footer-link">Treatments</a></li>
+        <li><a href="#gallery" class="footer-link">Results</a></li>
+        <li><a href="#contact" class="footer-link">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-heading">Treatments</p>
+      <ul class="space-y-3 text-sm">
+        <li><a href="#" class="footer-link">Medical Dermatology</a></li>
+        <li><a href="#" class="footer-link">Cosmetic Dermatology</a></li>
+        <li><a href="#" class="footer-link">Laser Treatments</a></li>
+        <li><a href="#" class="footer-link">Pediatric Care</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-heading">Clinic Hours</p>
+      <p class="text-sm leading-relaxed">Mon – Sat: 9:00 AM – 6:00 PM<br>Sunday: Closed</p>
+      <button id="openBookingBtnFooter" class="btn-clay text-sm mt-5">Book Now</button>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-teal-400">
+    <p>© 2026 Dr. Ayesha Khan Dermatology Clinic. All rights reserved.</p>
+    <div class="flex gap-6">
+      <a href="#" class="hover:text-clay transition-colors">Privacy Policy</a>
+      <a href="#" class="hover:text-clay transition-colors">Terms of Use</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ APPOINTMENT MODAL ============ -->
+<div id="bookingModal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4">
+  <div id="modalOverlay" class="absolute inset-0 bg-teal-950/70 backdrop-blur-sm"></div>
+  <div class="relative bg-white rounded-2xl max-w-lg w-full p-8 shadow-2xl modal-panel">
+    <button id="closeModalBtn" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-sand flex items-center justify-center text-teal-800 hover:bg-teal-100 transition-colors" aria-label="Close">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+    <p class="eyebrow">Quick Booking</p>
+    <h3 class="font-display text-2xl font-semibold text-teal-900 mt-2 mb-6">Request an Appointment</h3>
+    <form id="modalForm" novalidate>
+      <div>
+        <label class="form-label-light">Full Name</label>
+        <input type="text" name="name" class="form-input-light" placeholder="Your name">
+        <p class="form-error-light">Please enter your full name.</p>
+      </div>
+      <div class="mt-4">
+        <label class="form-label-light">Phone Number</label>
+        <input type="tel" name="phone" class="form-input-light" placeholder="+92 300 0000000">
+        <p class="form-error-light">Please enter a valid phone number.</p>
+      </div>
+      <div class="mt-4">
+        <label class="form-label-light">Preferred Treatment</label>
+        <select name="treatment" class="form-input-light">
+          <option value="">Select a treatment</option>
+          <option>General Consultation</option>
+          <option>Acne &amp; Scar Therapy</option>
+          <option>Botox &amp; Fillers</option>
+          <option>Laser Treatment</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-teal w-full mt-6 justify-center">Confirm Request</button>
+      <p id="modalSuccess" class="hidden text-teal-600 text-sm mt-4 text-center">Thank you — we'll confirm your appointment by phone shortly.</p>
+    </form>
+  </div>
+</div>
+
+<!-- Back to top -->
+<button id="backToTop" aria-label="Back to top" class="fixed bottom-8 right-8 w-12 h-12 rounded-full bg-teal-800 text-white flex items-center justify-center shadow-xl opacity-0 pointer-events-none translate-y-4 transition-all duration-300 z-40 hover:bg-clay">
+  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
